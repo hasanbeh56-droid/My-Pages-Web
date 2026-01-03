@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>كيف تعمل مواقع الويب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="موقع تعليمي يشرح كيف تعمل مواقع الويب من الكود إلى الشاشة">
+
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+    body {background:#f9fafb;color:#111;line-height:1.8;}
+    .navbar{background:#1e40af;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;flex-wrap:wrap;}
+    .logo{font-weight:800;font-size:1.1rem;}
+    .navbar nav a{color:#e5e7eb;margin-right:15px;text-decoration:none;font-weight:600;}
+    .navbar nav a:hover,.navbar nav a.active{color:#ffffff;}
+    .hero{text-align:center;padding:80px 20px;background:linear-gradient(135deg,#2563eb,#1e3a8a);color:white;}
+    .hero h1{font-size:3rem;margin-bottom:10px;}
+    .subtitle{font-size:1.3rem;margin-bottom:20px;}
+    .intro{max-width:750px;margin:auto;font-size:1.05rem;}
+    .btn{display:inline-block;margin-top:30px;background:white;color:#1e3a8a;padding:12px 30px;border-radius:8px;text-decoration:none;font-weight:bold;}
+    .overview{padding:60px 20px;text-align:center;}
+    .overview h2{margin-bottom:30px;font-size:2rem;}
+    .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;max-width:1000px;margin:auto;}
+    .step{background:white;padding:25px;border-radius:12px;box-shadow:0 10px 20px rgba(0,0,0,0.05);}
+    .step span{font-size:2rem;}
+    .sections{padding:60px 20px;text-align:center;background:#f3f4f6;}
+    .sections h2{margin-bottom:30px;font-size:2rem;}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1000px;margin:auto;}
+    .card{background:white;padding:25px;border-radius:12px;text-decoration:none;color:inherit;box-shadow:0 10px 20px rgba(0,0,0,0.05);transition:0.3s;}
+    .card:hover{transform:translateY(-5px);}
+    footer{background:#111827;color:#9ca3af;text-align:center;padding:20px;}
+    @media (max-width:600px){.hero h1{font-size:2.2rem;}.navbar{flex-direction:column;gap:10px;}}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">كيف يعمل الويب</div>
+    <nav>
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="web.html">الأساسيات</a>
+      <a href="web1.html">كيف يعمل</a>
+      <a href="web2.html">لغات الويب</a>
+      <a href="web3.html">النشر</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>كيف تعمل مواقع الويب</h1>
+    <p class="subtitle">رحلة من الكود إلى الشاشة</p>
+    <p class="intro">
+      في عصرنا الرقمي أصبحت مواقع الويب جزءًا من حياتنا اليومية،
+      لكن القليل يعرف ما الذي يحدث خلف الكواليس.
+      هنا ستفهم كيف يعمل الويب خطوة بخطوة وبأسلوب بسيط وتشبيهات يومية.
+    </p>
+    <a href="web.html" class="btn">ابدأ بأساسيات الويب</a>
+  </section>
+
+  <!-- Overview -->
+  <section class="overview">
+    <h2>رحلة إنشاء موقع ويب</h2>
+    <div class="steps">
+      <div class="step"><span>🧠</span><h3>فكرة</h3><p>كل موقع يبدأ بفكرة</p></div>
+      <div class="step"><span>⌨️</span><h3>كود</h3><p>كتابة HTML و CSS و JavaScript</p></div>
+      <div class="step"><span>🌐</span><h3>خادم</h3><p>رفع الموقع على الاستضافة</p></div>
+      <div class="step"><span>📱</span><h3>شاشة</h3><p>ظهور الموقع للمستخدم</p></div>
+    </div>
+  </section>
+
+  <!-- Sections -->
+  <section class="sections">
+    <h2>أقسام الموقع</h2>
+    <div class="cards">
+      <a href="web.html" class="card">
+        <h3>الأساسيات</h3>
+        <p>ما هو الويب؟ وما الفرق بينه وبين الإنترنت</p>
+     </a>
+      <a href="web1.html" class="card">
+        <h3>كيف يعمل الويب؟</h3>
+        <p>العميل، الخادم، الطلب والاستجابة</p>
+      </a>
+      <a href="web2.html" class="card">
+        <h3>لغات الويب</h3>
+        <p>HTML – CSS – JavaScript</p>
+      </a>
+      <a href="web3.html" class="card">
+        <h3>النشر والاستضافة</h3>
+        <p>كيف يصبح موقعك متاحًا للعالم</p>
+      </a>
+    </div>
+   a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 – كيف يعمل الويب</p>
+  </footer>
+
+  <script>
+    console.log("أهلًا بك في الصفحة الرئيسية 🚀");
+  </script>
+</body>
+</html>

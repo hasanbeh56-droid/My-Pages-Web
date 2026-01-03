@@ -1,0 +1,81 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>لغات الويب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تعلم لغات الويب: HTML, CSS, JavaScript">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+    body {background:#f9fafb;color:#111;line-height:1.8;}
+    .navbar{background:#1e40af;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;flex-wrap:wrap;}
+    .logo{font-weight:800;font-size:1.1rem;}
+    .navbar nav a{color:#e5e7eb;margin-right:15px;text-decoration:none;font-weight:600;}
+    .navbar nav a:hover,.navbar nav a.active{color:#ffffff;}
+    .hero{text-align:center;padding:60px 20px;background:#2563eb;color:white;border-radius:0 0 20px 20px;}
+    .hero h1{font-size:2.5rem;margin-bottom:10px;}
+    .intro{max-width:700px;margin:auto;font-size:1.05rem;margin-top:20px;}
+    .section{padding:50px 20px;max-width:900px;margin:auto;background:white;border-radius:12px;margin-bottom:30px;box-shadow:0 10px 20px rgba(0,0,0,0.05);}
+    .section h2{margin-bottom:20px;font-size:1.8rem;text-align:center;}
+    footer{background:#111827;color:#9ca3af;text-align:center;padding:20px;margin-top:30px;}
+    @media(max-width:600px){.hero h1{font-size:2rem;}.navbar{flex-direction:column;gap:10px;}}
+    a.btn{display:inline-block;margin-top:20px;background:#1e40af;color:white;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;margin-right:10px;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">كيف يعمل الويب</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="web.html">الأساسيات</a>
+      <a href="web1.html">كيف يعمل</a>
+      <a href="web2.html" class="active">لغات الويب</a>
+      <a href="web3.html">النشر</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>لغات الويب</h1>
+    <p class="intro">هنا ستتعلم اللغات الأساسية لبناء أي موقع: HTML, CSS, JavaScript، بطريقة بسيطة وتشبيهات يومية.</p>
+  </section>
+
+  <!-- محتوى صفحة لغات الويب -->
+  <section class="section" dir = rtl>
+    <h2>HTML – الهيكل العظمي</h2>
+    <p >HTML هي عظام الموقع، تحدد أين تكون الغرف والعناصر. بدون HTML، لا يمكن عرض أي محتوى.</p>
+  </section>
+
+  <section class="section">
+    <h2>CSS – المظهر والتصميم</h2>
+    <p>CSS هي الملابس والمظهر الخارجي للموقع، تحدد الألوان، الخطوط، والتنسيق. تجعل الموقع جميل ومرتب.</p>
+  </section>
+
+  <section class="section">
+    <h2>JavaScript – التفاعل والحركة</h2>
+    <p>JavaScript هي العضلات والحركة، تجعل الموقع حيًّا ويتفاعل مع المستخدم، مثل الأزرار المنسدلة أو الصور المتحركة.</p>
+  </section>
+
+  <section class="section">
+    <h2>تجربة متكاملة</h2>
+    <p>هذه اللغات الثلاثة تعمل معًا: HTML للهيكل، CSS للتصميم، JavaScript للتفاعل. كل موقع يحتاج الثلاثة ليكون كامل.</p>
+    <a href="index.html" class="btn">الرئيسية</a>
+    <a href="web.html" class="btn">الأساسيات</a>
+    <a href="web1.html" class="btn">كيف يعمل</a>
+  </section>
+
+  <footer>
+    <p>© 2026 – كيف يعمل الويب</p>
+  </footer>
+
+  <script>
+    console.log("أهلًا بك في صفحة لغات الويب 💻");
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>كيف يعمل الويب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="شرح مبسط لكيفية عمل مواقع الويب">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+    body {background:#f9fafb;color:#111;line-height:1.8;}
+    .navbar{background:#1e40af;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 30px;flex-wrap:wrap;}
+    .logo{font-weight:800;font-size:1.1rem;}
+    .navbar nav a{color:#e5e7eb;margin-right:15px;text-decoration:none;font-weight:600;}
+    .navbar nav a:hover,.navbar nav a.active{color:#ffffff;}
+    .hero{text-align:center;padding:60px 20px;background:#2563eb;color:white;border-radius:0 0 20px 20px;}
+    .hero h1{font-size:2.5rem;margin-bottom:10px;}
+    .intro{max-width:700px;margin:auto;font-size:1.05rem;margin-top:20px;}
+    .section{padding:50px 20px;max-width:900px;margin:auto;background:white;border-radius:12px;margin-bottom:30px;box-shadow:0 10px 20px rgba(0,0,0,0.05);}
+    .section h2{margin-bottom:20px;font-size:1.8rem;text-align:center;}
+    footer{background:#111827;color:#9ca3af;text-align:center;padding:20px;margin-top:30px;}
+    @media(max-width:600px){.hero h1{font-size:2rem;}.navbar{flex-direction:column;gap:10px;}}
+    a.btn{display:inline-block;margin-top:20px;background:#1e40af;color:white;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:bold;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">كيف يعمل الويب</div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="web.html">الأساسيات</a>
+      <a href="web1.html" class="active">كيف يعمل</a>
+      <a href="web2.html">لغات الويب</a>
+      <a href="web3.html">النشر</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>كيف يعمل الويب؟</h1>
+    <p class="intro">هنا ستتعلم ما يحدث وراء الكواليس عندما تفتح أي موقع على الإنترنت، بطريقة بسيطة وتشبيهات يومية.</p>
+    
+  </section>
+
+  <!-- محتوى صفحة كيف يعمل الويب -->
+  <section class="section">
+    <h2>العميل والخادم (Client & Server)</h2>
+    <p>تخيّل أن جهازك هو العميل، والخادم هو المطعم. أنت تطلب وجبة (موقع) من المطعم، والخادم يحضرها لك. طلبك هذا يسمى "Request" واستجابة المطعم "Response".</p>
+  </section>
+
+  <section class="section">
+    <h2>طلبات HTTP/HTTPS</h2>
+    <p>كل طلب ترسله للويب يتم عبر بروتوكول HTTP أو HTTPS. HTTPS يشبه طلب وجبة مغلفة جيدًا ومؤمنة لضمان السلامة.</p>
+  </section>
+
+  <section class="section">
+    <h2>نظام أسماء النطاقات (DNS)</h2>
+    <p>DNS هو دليل الهاتف للإنترنت، يترجم اسم الموقع الذي تكتبه (مثل example.com) إلى عنوان IP الذي يعرف الخادم مكانه على الإنترنت.</p>
+  </section>
+
+  <section class="section">
+    <h2>المتصفح</h2>
+    <p>المتصفح مثل شاشة العرض التي تعرض لك الموقع. هو المسؤول عن ترتيب العناصر، الألوان، النصوص، والصور لتظهر لك الصفحة كما كتبها المطور.</p>
+    <a href="index.html" class="btn">العودة للرئيسية</a>
+    <a href="web.html" class="btn">العودة للأساسيات</a>
+  </section>
+
+  <footer>
+    <p>© 2026 – كيف يعمل الويب</p>
+  </footer>
+
+  <script>
+    console.log("أهلًا بك في صفحة كيف يعمل الويب 📡");
+  </script>
+
+</body>
+</html>
+
